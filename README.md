@@ -4,7 +4,7 @@
 This Cloudflare Worker script provides a security layer that blocks incoming WhatsApp platform requests to a specific API endpoint. It acts as a middleware filter at the edge, preventing WhatsApp-based notifications from reaching your backend services.
 
 ## Features
-- **Platform-specific blocking**: Specifically targets and blocks requests containing `"platform":"WA"` in the request body (for example)
+- **Platform-specific blocking**: Specifically targets and blocks requests containing (FOR EXAMPLE) `"platform":"WA"` in the request body
 - **Selective endpoint protection**: Only processes requests to `<YOUR_API)` endpoint
 - **Detailed error responses**: Returns structured JSON error messages with tracking information
 - **Pass-through for other traffic**: All non-matching requests pass through unchanged
