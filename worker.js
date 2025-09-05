@@ -6,7 +6,7 @@ async function handleRequest(request) {
   const url = new URL(request.url)
 
   // Only process the specific endpoint
-  if (url.pathname === '/v1/notification/inbound/ada' && request.method === 'POST') {
+  if (url.pathname === '<YOUR_API)' && request.method === 'POST') {
     try {
       // Read request body
       const body = await request.text()
@@ -43,4 +43,5 @@ async function handleRequest(request) {
 
   // Pass through all other requests unchanged
   return fetch(request)
+
 }
